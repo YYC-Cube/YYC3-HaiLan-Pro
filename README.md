@@ -6,7 +6,7 @@
 > _万象归元于云枢 | 深栈智启新纪元_
 > **_All things converge in cloud pivot; Deep stacks ignite a new era of intelligence_**
 
-![海蓝 HaiLan](public/hero-readme.png)
+<img src="public/yyc3-family.png" alt="YYC³ AI Family" width="1800" height="450" />
 
 **海蓝 (HaiLan)** 是一款基于 React 18.2、Vite 6 构建的私密健康管理 PWA。项目以「隐私至上」为核心，通过匿名 DID 体系、端侧加密与本地化数据管理，为用户提供安全、私密、可离线使用的健康生活管理体验。
 
@@ -103,6 +103,10 @@
 | 生物设备 | localStorage | `hailan_auth_devices` |
 | 隐私数据 | localStorage | `hailan_secure_*` |
 | 离线缓存 | IndexedDB | `HaiLanDB` |
+
+---
+
+<img src="public/hero-readme.jpg" alt="海蓝 HaiLan Pro 视觉预览" width="1850" height="450" />
 
 ---
 
