@@ -61,29 +61,6 @@
       "purpose": "any maskable"
     }
   ],
-  "screenshots": [
-    {
-      "src": "/screenshots/home.png",
-      "sizes": "1080x1920",
-      "type": "image/png",
-      "form_factor": "narrow",
-      "label": "首页"
-    },
-    {
-      "src": "/screenshots/product.png",
-      "sizes": "1080x1920",
-      "type": "image/png",
-      "form_factor": "narrow",
-      "label": "商品详情"
-    },
-    {
-      "src": "/screenshots/home-wide.png",
-      "sizes": "1920x1080",
-      "type": "image/png",
-      "form_factor": "wide",
-      "label": "首页（桌面）"
-    }
-  ],
   "shortcuts": [
     {
       "name": "商品搜索",
