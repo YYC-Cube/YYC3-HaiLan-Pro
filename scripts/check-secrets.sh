@@ -18,7 +18,8 @@ set -uo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT" || exit 2
 
-SCAN_DIRS=(src utils public scripts supabase)
+# supabase/ Edge Function 源码已移除（前端无依赖），不再纳入扫描范围
+SCAN_DIRS=(src utils public scripts)
 HIT=0
 REPORT_HITS=()
 

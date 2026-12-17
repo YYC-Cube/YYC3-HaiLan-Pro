@@ -16,7 +16,7 @@
 
 [![CI](https://github.com/YYC-Cube/YYC3-HaiLan-Pro/actions/workflows/ci.yml/badge.svg)](https://github.com/YYC-Cube/YYC3-HaiLan-Pro/actions/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-6.3.5-646CFF.svg?logo=vite&logoColor=white)](https://vite.dev/)
+[![Vite](https://img.shields.io/badge/Vite-6.4.6-646CFF.svg?logo=vite&logoColor=white)](https://vite.dev/)
 [![React](https://img.shields.io/badge/React-18.2-61DAFB.svg?logo=react&logoColor=black)](https://react.dev/)
 [![Tailwind](https://img.shields.io/badge/Tailwind-4.1-06B6D4.svg?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![PWA](https://img.shields.io/badge/PWA-Enabled-3A3A3A.svg?logo=vitepwa&logoColor=FFD430)](https://vite-pwa.netlify.app/)
@@ -61,18 +61,18 @@
 | 层级 | 技术 | 版本 |
 | ---- | ---- | ---- |
 | 框架 | React / React DOM | 18.2.0 |
-| 构建 | Vite | 6.3.5 |
+| 构建 | Vite | 6.4.6 |
 | 语言 | TypeScript（strict） | 5.6.3 |
 | 样式 | Tailwind CSS | 4.1.12 |
 | UI 组件 | MUI 6.4 · Radix UI · Lucide React | — |
 | 动效 | Framer Motion | 10.18.0 |
 | 3D / 图表 | Three.js · @react-three/fiber · Recharts | — |
-| 路由 | react-router | 6.30.3 |
-| 后端 | Supabase Edge Functions（Deno） | — |
+| 路由 | react-router | 7.18.6 |
+| 后端 | Supabase JS 客户端（Edge Functions 源码已移除） | ^2.93.3 |
 | 测试 | Vitest · @testing-library/react | 2.1.9 |
 | 包管理 | pnpm（单包，非 workspace） | 10.x |
 
-> ⚠️ **技术栈口径说明**：本项目为前端原型，后端能力由 Supabase Edge Functions 承载。自研后端（PG15 + Redis）迁移方案见 [迁移可行性评估](./docs/YYC3-自研架构迁移可行性评估.md)。
+> ⚠️ **技术栈口径说明**：本项目为前端原型，Supabase 仅作 JS 客户端接入位，原 Deno Edge Functions 源码已移除（前端无依赖）。自研后端（PG15 + Redis）迁移方案见 [迁移可行性评估](./docs/YYC3-自研架构迁移可行性评估.md)。
 
 ---
 
@@ -91,7 +91,7 @@
 │                     API 契约（api.client）                    │
 │  /assets · /ipfs/* · /guardian/* · /chat/completions        │
 ├─────────────────────────────────────────────────────────────┤
-│              后端（Supabase Edge Functions / Deno）           │
+│              后端接入位（Supabase JS 客户端）                │
 │  make-server（路由分发）· ipfs · assets · kv_store · swarm  │
 └─────────────────────────────────────────────────────────────┘
 ```
@@ -204,7 +204,7 @@ pnpm dev
 
 - [ ] 后端架构路线决议（NAS 本地库 vs PG15 + Redis，见 Q-A）
 - [ ] 原匿名令牌轮换（曾入库，需在后台轮换）
-- [ ] Edge Functions 由 Mock 数据升级为真实实现
+- [ ] 后端接入位由本地模式迁移至自研架构（PG15 + Redis）
 - [ ] 主包体积优化（当前 1.93 MB / gzip 523 KB）
 - [ ] 补充 E2E 测试与依赖漏洞门禁
 

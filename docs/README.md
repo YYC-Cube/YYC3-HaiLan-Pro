@@ -45,12 +45,12 @@ HaiLan Pro (海蓝) 是新一代高端、私密、智能的情趣健康生活管
 
 #### 实际实现技术栈（2026-11-19 经源码核实）
 
-- **前端**：React 18.2.0 + Vite 6.3.5 + TypeScript 严格模式
+- **前端**：React 18.2.0 + Vite 6.4.6 + TypeScript 严格模式
 - **UI**：MUI 6.4.0 + Radix UI + Tailwind CSS 4.1.12 + Framer Motion 10.18
-- **路由**：react-router 6.30.3（MemoryRouter）
-- **后端/BaaS**：Supabase（`@supabase/supabase-js` ^2.93.3）+ Deno Edge Functions
+- **路由**：react-router 7.18.6（MemoryRouter）
+- **后端/BaaS**：Supabase JS 客户端（`@supabase/supabase-js` ^2.93.3）；原 Deno Edge Functions 源码已移除（前端无依赖）
 - **数据持久化**：React Context + localStorage；IndexedDB（Service Worker）
-- **形态**：PWA；部署目标 Vercel
+- **形态**：PWA；部署 GitHub Pages（hailan.yyc3.top）
 - **说明**：规划栈（NestJS/PG16/Mongo/Redis/K8s）与实际栈存在重大偏差，详见
   [《YYC3-首次技术调研与文档架构审核报告》](./YYC3-首次技术调研与文档架构审核报告.md) §二、§六 Q-01。
 
