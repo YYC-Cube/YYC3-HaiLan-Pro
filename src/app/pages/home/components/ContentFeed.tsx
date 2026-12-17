@@ -8,8 +8,8 @@ import Slider from "react-slick";
 
 // Health log cover images from public folder
 const coverImg1 = '/health-log-22.jpg';
-const coverImg2 = '/health-log-.jpg-23.jpg';
-const coverImg3 = '/health-log-.jpg-24.jpg';
+const coverImg2 = '/health-log-23.jpg';
+const coverImg3 = '/health-log-24.jpg';
 const coverImg4 = '/health-log-25.png';
 
 // Custom Minimal Slick Styles
