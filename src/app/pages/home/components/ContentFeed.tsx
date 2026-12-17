@@ -10,7 +10,7 @@ import Slider from "react-slick";
 const coverImg1 = '/health-log-22.jpg';
 const coverImg2 = '/health-log-23.jpg';
 const coverImg3 = '/health-log-24.jpg';
-const coverImg4 = '/health-log-25.png';
+const coverImg4 = '/health-log-25.jpg';
 
 // Custom Minimal Slick Styles
 const SlickStyles = () => (
