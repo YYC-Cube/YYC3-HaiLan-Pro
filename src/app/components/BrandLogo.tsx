@@ -1,8 +1,11 @@
 import React from 'react';
-import { ImageWithFallback } from '@/app/components/figma/ImageWithFallback';
 
-// Brand logos from public folder
-const logoIcon = '/icon.png';
+/**
+ * 品牌资源统一引用（全端一致）：
+ * - icon：纯图形 logo（hailan-logo/），用于 App 图标、favicon、紧凑导航
+ * - full：图文 logo（hailan-logo-icons/ 的 Web 适配版 icon.png），用于品牌展示
+ */
+const logoIcon = '/hailan-logo/pwa/icon-192x192.png';
 const logoFull = '/icon.png';
 
 interface BrandLogoProps {

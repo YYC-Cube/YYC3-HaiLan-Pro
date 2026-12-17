@@ -188,8 +188,8 @@ self.addEventListener('push', (event) => {
   let notificationData = {
     title: '海蓝 HaiLan',
     body: '您有新消息',
-    icon: '/icons/icon-192x192.png',
-    badge: '/icons/badge-72x72.png',
+    icon: '/hailan-logo/pwa/icon-192x192.png',
+    badge: '/hailan-logo/pwa/icon-72x72.png',
   };
   
   if (event.data) {
@@ -207,8 +207,8 @@ self.addEventListener('push', (event) => {
   
   const options = {
     body: notificationData.body,
-    icon: notificationData.icon || '/icons/icon-192x192.png',
-    badge: notificationData.badge || '/icons/badge-72x72.png',
+    icon: notificationData.icon || '/hailan-logo/pwa/icon-192x192.png',
+    badge: notificationData.badge || '/hailan-logo/pwa/icon-72x72.png',
     vibrate: [200, 100, 200],
     tag: notificationData.tag || 'default',
     data: {
@@ -220,12 +220,10 @@ self.addEventListener('push', (event) => {
       {
         action: 'explore',
         title: '查看详情',
-        icon: '/icons/action-explore.png',
       },
       {
         action: 'close',
         title: '关闭',
-        icon: '/icons/action-close.png',
       },
     ],
     requireInteraction: false,

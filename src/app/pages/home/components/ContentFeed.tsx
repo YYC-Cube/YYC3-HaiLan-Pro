@@ -143,21 +143,21 @@ export function ContentFeed() {
               category="社区"
               title="向伴侣介绍智能器具的 5 种温馨方法"
               meta="2千阅读 • 15条评论"
-              imageUrl="https://images.unsplash.com/photo-1516307362420-332053641f6e?q=80&w=400&auto=format&fit=crop"
+              imageUrl="/hero-carousel-31.jpg"
            />
            <ArticleCard 
               id="sidebar-2"
               category="健康"
               title="盆底健康：适合所有人的日常锻炼指南"
               meta="5分钟阅读 • A. Smith博士"
-              imageUrl="https://images.unsplash.com/photo-1518310383802-640c2de311b2?q=80&w=400&auto=format&fit=crop"
+              imageUrl="/hero-carousel-32.jpg"
            />
            <ArticleCard 
               id="sidebar-3"
               category="指南"
               title="选择您的第一个智能设备：全面隐私保护指南"
               meta="昨日更新"
-              imageUrl="https://images.unsplash.com/photo-1555664424-778a1e5e1b48?q=80&w=400&auto=format&fit=crop"
+              imageUrl="/hero-carousel-33.jpg"
            />
 
            <div className="bg-brand-deep-blue/5 rounded-xl p-6 border border-brand-deep-blue/10">

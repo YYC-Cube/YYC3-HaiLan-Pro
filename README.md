@@ -8,6 +8,10 @@
 
 <img src="public/yyc3-family.png" alt="YYC³ AI Family" width="1800" height="450" />
 
+<p align="center">
+  <img src="public/icon.png" alt="海蓝成人 · HAI LAN CHENG REN" width="1186" height="327" />
+</p>
+
 **海蓝 (HaiLan)** 是一款基于 React 18.2、Vite 6 构建的私密健康管理 PWA。项目以「隐私至上」为核心，通过匿名 DID 体系、端侧加密与本地化数据管理，为用户提供安全、私密、可离线使用的健康生活管理体验。
 
 [![CI](https://github.com/YYC-Cube/YYC3-HaiLan-Pro/actions/workflows/ci.yml/badge.svg)](https://github.com/YYC-Cube/YYC3-HaiLan-Pro/actions/workflows/ci.yml)

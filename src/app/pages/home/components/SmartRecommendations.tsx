@@ -66,7 +66,7 @@ export function SmartRecommendations({ privacyMode = false, className, compact =
         name: "灵动曲线体验版",
         price: "¥599.00",
         rating: 4.6,
-        image: "https://images.unsplash.com/photo-1563172105-04353d5a4993?q=80&w=1080&auto=format&fit=crop",
+        image: "/hero-carousel-35.jpg",
         tag: "推荐",
     },
     {
